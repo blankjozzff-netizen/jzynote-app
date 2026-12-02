@@ -1,0 +1,5 @@
+JZYNOTE/
+├── index.html
+├── manifest.json
+├── service-worker.js
+└── icon.svg
